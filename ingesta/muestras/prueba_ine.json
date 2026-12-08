@@ -1,0 +1,4935 @@
+{
+  "consultado_utc": "2026-12-08T16:05:02.949058+00:00",
+  "url": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76141?date=20260101:20261207",
+  "http_status": 200,
+  "datos": [
+    {
+      "COD": "IPC308208",
+      "Nombre": "Valencia/València. Índice general. Índice. ",
+      "FK_Unidad": 133,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 105.587,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 104.768,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 104.523,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 103.891,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 103.537,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 102.73,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 102.586,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 102.204,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 101.344,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 100.727,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308209",
+      "Nombre": "Valencia/València. Índice general. Variación mensual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 0.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 0.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 0.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 0.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 0.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 0.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": -0.4,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308207",
+      "Nombre": "Valencia/València. Índice general. Variación anual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 4.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 4.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 4.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 3.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 3.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 3.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 2.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 3.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 2.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 2.5,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308210",
+      "Nombre": "Valencia/València. Índice general. Variación en lo que va de año. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 4.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 3.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 3.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 2.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 2.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 1.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 1.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 1.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": -0.4,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308212",
+      "Nombre": "Valencia/València. Alimentos y bebidas no alcohólicas. Índice. ",
+      "FK_Unidad": 133,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 102.935,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 101.583,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 101.334,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 101.441,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 102.14,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 102.298,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 102.021,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 102.019,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 102.047,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 101.445,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308213",
+      "Nombre": "Valencia/València. Alimentos y bebidas no alcohólicas. Variación mensual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 1.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 0.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": -0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": -0.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": -0.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 0.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308211",
+      "Nombre": "Valencia/València. Alimentos y bebidas no alcohólicas. Variación anual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 2.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 2.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 1.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 1.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 1.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 1.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 2.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 2.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 3.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 3.1,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308214",
+      "Nombre": "Valencia/València. Alimentos y bebidas no alcohólicas. Variación en lo que va de año. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 1.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 0.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 0.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 1.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 1.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 1.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 1.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 1.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308236",
+      "Nombre": "Valencia/València. Bebidas alcohólicas y tabaco. Índice. ",
+      "FK_Unidad": 133,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 103.67,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 103.723,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 102.739,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 102.48,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 103.638,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 103.084,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 103.822,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 104.109,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 104.545,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 103.954,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308237",
+      "Nombre": "Valencia/València. Bebidas alcohólicas y tabaco. Variación mensual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": -0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 1.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 0.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": -1.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 0.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": -0.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": -0.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": -0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 2.1,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308235",
+      "Nombre": "Valencia/València. Bebidas alcohólicas y tabaco. Variación anual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 3.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 3.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 2.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 2.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 3.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 3.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 4.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 4.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 5.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 5.4,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308238",
+      "Nombre": "Valencia/València. Bebidas alcohólicas y tabaco. Variación en lo que va de año. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 1.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 1.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 0.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 0.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 1.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 1.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 1.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 2.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 2.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 2.1,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308216",
+      "Nombre": "Valencia/València. Vestido y calzado. Índice. ",
+      "FK_Unidad": 133,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 105.124,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 99.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 90.974,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 91.37,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 101.006,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 102.147,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 102.593,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 97.719,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 92.211,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 92.949,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308217",
+      "Nombre": "Valencia/València. Vestido y calzado. Variación mensual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 6.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 8.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": -0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": -9.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": -1.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": -0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 5.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 6.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": -0.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": -12.2,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308215",
+      "Nombre": "Valencia/València. Vestido y calzado. Variación anual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": -1.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 0.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": -2.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": -2.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": -1.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": -2.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": -0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 1.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": -0.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": -1.5,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308218",
+      "Nombre": "Valencia/València. Vestido y calzado. Variación en lo que va de año. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": -0.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": -6.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": -14.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": -13.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": -4.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": -3.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": -3.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": -7.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": -12.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": -12.2,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308220",
+      "Nombre": "Valencia/València. Vivienda, agua, electricidad, gas y otros combustibles. Índice. ",
+      "FK_Unidad": 133,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 111.873,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 108.206,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 107.313,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 106.793,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 105.198,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 100.059,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 99.947,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 101.971,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 102.373,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 102.582,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308221",
+      "Nombre": "Valencia/València. Vivienda, agua, electricidad, gas y otros combustibles. Variación mensual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 3.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 0.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 0.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 1.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 5.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": -2.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": -0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": -0.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 0.8,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308219",
+      "Nombre": "Valencia/València. Vivienda, agua, electricidad, gas y otros combustibles. Variación anual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 10.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 8.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 7.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 6.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 5.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 1.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 2.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 3.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 1.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 3.0,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308222",
+      "Nombre": "Valencia/València. Vivienda, agua, electricidad, gas y otros combustibles. Variación en lo que va de año. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 9.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 6.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 5.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 4.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 3.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": -1.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": -1.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 0.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 0.8,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308224",
+      "Nombre": "Valencia/València. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Índice. ",
+      "FK_Unidad": 133,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 102.055,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 101.666,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 101.36,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 101.622,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 101.877,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 102.025,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 101.641,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 101.518,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 101.022,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 100.483,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308225",
+      "Nombre": "Valencia/València. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación mensual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 0.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": -0.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": -0.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": -0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 0.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": -0.3,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308223",
+      "Nombre": "Valencia/València. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación anual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 1.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 1.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 1.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 2.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 1.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 1.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 1.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 2.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 1.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 1.2,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308226",
+      "Nombre": "Valencia/València. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación en lo que va de año. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 1.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 0.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 0.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 0.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 1.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 1.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 0.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 0.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": -0.3,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308228",
+      "Nombre": "Valencia/València. Sanidad. Índice. ",
+      "FK_Unidad": 133,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 101.831,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 101.877,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 101.288,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 101.496,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 101.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 101.631,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 101.239,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 101.119,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 100.973,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 100.502,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308229",
+      "Nombre": "Valencia/València. Sanidad. Variación mensual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 0.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": -0.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": -0.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308227",
+      "Nombre": "Valencia/València. Sanidad. Variación anual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 0.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 1.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 0.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 0.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 1.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 1.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 1.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 1.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 2.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 2.2,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308230",
+      "Nombre": "Valencia/València. Sanidad. Variación en lo que va de año. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 1.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 1.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 0.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 1.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 1.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 1.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 0.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 0.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308232",
+      "Nombre": "Valencia/València. Transporte. Índice. ",
+      "FK_Unidad": 133,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 109.932,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 109.763,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 109.648,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 106.322,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 103.876,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 105.261,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 105.408,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 104.644,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 100.728,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 99.745,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308233",
+      "Nombre": "Valencia/València. Transporte. Variación mensual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 0.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 3.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 2.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": -1.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": -0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 0.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 3.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 1.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": -0.9,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308231",
+      "Nombre": "Valencia/València. Transporte. Variación anual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 9.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 9.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 9.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 5.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 4.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 6.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 5.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 4.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308234",
+      "Nombre": "Valencia/València. Transporte. Variación en lo que va de año. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 9.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 9.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 9.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 5.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 3.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 4.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 4.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 4.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": -0.9,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308240",
+      "Nombre": "Valencia/València. Información y comunicaciones. Índice. ",
+      "FK_Unidad": 133,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 103.666,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 102.559,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 102.459,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 101.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 100.273,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 100.265,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 100.728,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 100.767,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 100.668,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 100.205,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308241",
+      "Nombre": "Valencia/València. Información y comunicaciones. Variación mensual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 1.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 1.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 1.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": -0.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 1.4,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308239",
+      "Nombre": "Valencia/València. Información y comunicaciones. Variación anual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 4.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 3.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 3.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 2.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": -1.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": -0.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": -0.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": -0.4,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308242",
+      "Nombre": "Valencia/València. Información y comunicaciones. Variación en lo que va de año. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 5.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 3.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 3.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 2.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 1.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 1.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 2.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 2.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 1.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 1.4,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308244",
+      "Nombre": "Valencia/València. Actividades recreativas, deporte y cultura. Índice. ",
+      "FK_Unidad": 133,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 102.874,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 103.297,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 105.426,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 105.067,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 103.45,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 101.762,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 101.686,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 100.656,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 100.045,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 99.299,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308245",
+      "Nombre": "Valencia/València. Actividades recreativas, deporte y cultura. Variación mensual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": -0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": -2.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 0.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 1.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 1.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 1.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 0.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": -2.3,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308243",
+      "Nombre": "Valencia/València. Actividades recreativas, deporte y cultura. Variación anual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 4.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 3.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 1.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 1.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 2.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 3.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 0.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 2.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 2.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 1.8,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308246",
+      "Nombre": "Valencia/València. Actividades recreativas, deporte y cultura. Variación en lo que va de año. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 1.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 1.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 3.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 3.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 1.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": -0.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": -1.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": -2.3,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308248",
+      "Nombre": "Valencia/València. Enseñanza. Índice. ",
+      "FK_Unidad": 133,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 106.838,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 105.589,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 103.195,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 103.195,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 103.161,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 103.161,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 103.161,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 103.161,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 102.747,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 102.747,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308249",
+      "Nombre": "Valencia/València. Enseñanza. Variación mensual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 1.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 2.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308247",
+      "Nombre": "Valencia/València. Enseñanza. Variación anual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 4.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 4.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 3.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 3.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 4.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 4.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 4.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 4.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 4.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 4.2,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308250",
+      "Nombre": "Valencia/València. Enseñanza. Variación en lo que va de año. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 4.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 2.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308252",
+      "Nombre": "Valencia/València. Restaurantes y servicios de alojamiento. Índice. ",
+      "FK_Unidad": 133,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 105.836,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 106.551,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 107.516,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 107.18,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 106.118,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 104.491,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 103.714,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 102.626,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 102.226,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 101.051,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308253",
+      "Nombre": "Valencia/València. Restaurantes y servicios de alojamiento. Variación mensual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": -0.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": -0.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 0.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 1.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 1.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 0.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 1.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 1.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 0.5,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308251",
+      "Nombre": "Valencia/València. Restaurantes y servicios de alojamiento. Variación anual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 4.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 4.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 5.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 5.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 5.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 5.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 4.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 4.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 5.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 4.9,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308254",
+      "Nombre": "Valencia/València. Restaurantes y servicios de alojamiento. Variación en lo que va de año. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 5.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 5.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 6.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 6.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 5.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 3.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 3.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 2.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 1.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 0.5,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308256",
+      "Nombre": "Valencia/València. Seguros y servicios financieros. Índice. ",
+      "FK_Unidad": 133,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 103.85,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 103.79,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 103.66,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 103.606,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 103.492,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 102.674,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 102.513,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 102.097,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 101.797,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 101.877,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308257",
+      "Nombre": "Valencia/València. Seguros y servicios financieros. Variación mensual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 0.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 0.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 0.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 0.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": -0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 0.9,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308255",
+      "Nombre": "Valencia/València. Seguros y servicios financieros. Variación anual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 2.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 2.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 2.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 2.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 2.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 3.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 3.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 3.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 3.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 3.9,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308258",
+      "Nombre": "Valencia/València. Seguros y servicios financieros. Variación en lo que va de año. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 2.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 2.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 2.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 2.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 2.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 1.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 1.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 1.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 0.9,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308260",
+      "Nombre": "Valencia/València. Cuidado personal, protección social, y bienes y servicios diversos. Índice. ",
+      "FK_Unidad": 133,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 102.998,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 102.749,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 102.644,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 102.599,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 102.757,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 102.257,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 102.576,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 102.051,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 102.307,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 101.302,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308261",
+      "Nombre": "Valencia/València. Cuidado personal, protección social, y bienes y servicios diversos. Variación mensual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 0.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 0.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 0.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": -0.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 0.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": -0.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 0.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": -0.3,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 1.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": -0.2,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308259",
+      "Nombre": "Valencia/València. Cuidado personal, protección social, y bienes y servicios diversos. Variación anual. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 2.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 2.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 2.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 2.9,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 2.6,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 2.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 3.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 2.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 3.4,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": 2.4,
+          "Secreto": false
+        }
+      ]
+    },
+    {
+      "COD": "IPC308262",
+      "Nombre": "Valencia/València. Cuidado personal, protección social, y bienes y servicios diversos. Variación en lo que va de año. ",
+      "FK_Unidad": 135,
+      "FK_Escala": 1,
+      "Data": [
+        {
+          "Fecha": 1790805600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 10,
+          "Anyo": 2026,
+          "Valor": 1.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1788213600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 9,
+          "Anyo": 2026,
+          "Valor": 1.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1785535200000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 8,
+          "Anyo": 2026,
+          "Valor": 1.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1782856800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 7,
+          "Anyo": 2026,
+          "Valor": 1.1,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1780264800000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 6,
+          "Anyo": 2026,
+          "Valor": 1.2,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1777586400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 5,
+          "Anyo": 2026,
+          "Valor": 0.7,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1774994400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 4,
+          "Anyo": 2026,
+          "Valor": 1.0,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1772319600000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 3,
+          "Anyo": 2026,
+          "Valor": 0.5,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1769900400000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 2,
+          "Anyo": 2026,
+          "Valor": 0.8,
+          "Secreto": false
+        },
+        {
+          "Fecha": 1767222000000,
+          "FK_TipoDato": 1,
+          "FK_Periodo": 1,
+          "Anyo": 2026,
+          "Valor": -0.2,
+          "Secreto": false
+        }
+      ]
+    }
+  ]
+}
