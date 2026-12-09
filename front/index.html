@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BolsilloUni</title>
+<style>
+  :root {
+    --fondo: #f4f7f5; --superficie: #ffffff; --texto: #12302f; --suave: #5b6f6c;
+    --linea: #d3ddd9; --acento: #0e7c7b; --acento-texto: #ffffff; --destacado: #e3a72f;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fondo: #0e1a19; --superficie: #162625; --texto: #e6f0ed; --suave: #9bb0ab;
+      --linea: #2a3f3d; --acento: #3cb7b5; --acento-texto: #0e1a19; --destacado: #f0b84a;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--texto);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header, main { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  header { padding-top: 28px; }
+  h1 { margin: 0; font-size: 2rem; letter-spacing: -0.02em; }
+  header p { margin: 4px 0 0; color: var(--suave); }
+  .aviso { margin: 16px 0 0; padding: 8px 12px; border-left: 4px solid var(--destacado);
+    background: var(--superficie); font-size: .92rem; }
+  main { display: grid; grid-template-columns: 1.1fr 1fr; gap: 20px; padding-top: 20px; padding-bottom: 40px; }
+  @media (max-width: 800px) { main { grid-template-columns: 1fr; } }
+  section { background: var(--superficie); border: 1px solid var(--linea); border-radius: 10px; padding: 18px; }
+  h2 { margin: 0 0 12px; font-size: 1.15rem; }
+  .col { display: grid; gap: 20px; align-content: start; }
+  /* chat */
+  #chat { display: flex; flex-direction: column; min-height: 460px; }
+  #log { flex: 1; overflow-y: auto; max-height: 420px; display: flex; flex-direction: column; gap: 10px; padding-bottom: 8px; }
+  .msg { max-width: 85%; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--linea); }
+  .msg.yo { align-self: flex-end; background: var(--acento); color: var(--acento-texto); border-color: var(--acento); }
+  form.fila { display: flex; gap: 8px; margin-top: 8px; }
+  input, button { font: inherit; }
+  input { padding: 8px 10px; border: 1px solid var(--linea); border-radius: 8px;
+    background: var(--fondo); color: var(--texto); min-width: 0; }
+  form.fila input { flex: 1; }
+  button { padding: 8px 14px; border: 0; border-radius: 8px; background: var(--acento);
+    color: var(--acento-texto); font-weight: 600; cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--destacado); outline-offset: 2px; }
+  /* gráfico */
+  #barras { display: flex; align-items: flex-end; gap: 3px; height: 140px; border-bottom: 1px solid var(--linea); }
+  #barras div { flex: 1; background: var(--acento); border-radius: 3px 3px 0 0; opacity: .75; }
+  #barras div.barata { background: var(--destacado); opacity: 1; }
+  .ejes { display: flex; justify-content: space-between; color: var(--suave); font-size: .8rem; margin-top: 4px; }
+  .nota { color: var(--suave); font-size: .9rem; margin: 8px 0 0; }
+  /* simulador */
+  .campo { display: grid; grid-template-columns: 1fr 110px; gap: 8px; align-items: center; margin-bottom: 8px; }
+  #saldo { margin: 12px 0 0; font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+  #saldo.mal { color: #c0392b; }
+</style>
+</head>
+<body>
+<header>
+  <h1>BolsilloUni</h1>
+  <p>¿Te llega el dinero para estudiar en València?</p>
+  <p class="aviso">Versión de prueba con datos simulados. Todavía no está conectada a la API.</p>
+</header>
+
+<main>
+  <section id="chat" aria-labelledby="t-chat">
+    <h2 id="t-chat">Pregunta al asistente</h2>
+    <div id="log" role="log" aria-live="polite"></div>
+    <form class="fila" id="form-chat">
+      <input id="pregunta" type="text" aria-label="Tu pregunta" placeholder="¿A qué hora es más barata la luz?" autocomplete="off">
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <div class="col">
+    <section aria-labelledby="t-luz">
+      <h2 id="t-luz">Precio de la luz hoy</h2>
+      <div id="barras" role="img" aria-label="Precio de la electricidad por hora, con las horas más baratas destacadas"></div>
+      <div class="ejes"><span>00:00</span><span>12:00</span><span>23:00</span></div>
+      <p class="nota" id="nota-luz"></p>
+    </section>
+
+    <section aria-labelledby="t-sim">
+      <h2 id="t-sim">Simulador de presupuesto mensual</h2>
+      <div class="campo"><label for="ingresos">Ingresos (€)</label><input id="ingresos" type="number" min="0" value="900"></div>
+      <div class="campo"><label for="alquiler">Alquiler (€)</label><input id="alquiler" type="number" min="0" value="400"></div>
+      <div class="campo"><label for="comida">Comida (€)</label><input id="comida" type="number" min="0" value="200"></div>
+      <div class="campo"><label for="luz">Luz e internet (€)</label><input id="luz" type="number" min="0" value="60"></div>
+      <div class="campo"><label for="transporte">Transporte (€)</label><input id="transporte" type="number" min="0" value="30"></div>
+      <div class="campo"><label for="otros">Otros gastos (€)</label><input id="otros" type="number" min="0" value="150"></div>
+      <p id="saldo" aria-live="polite"></p>
+    </section>
+  </div>
+</main>
+
+<script>
+  // Datos simulados. Cuando exista la API se sustituyen por llamadas a /luz/hoy, /presupuesto y /chat.
+  const preciosLuz = [52, 48, 44, 41, 40, 43, 55, 78, 96, 88, 72, 66, 60, 58, 56, 62, 74, 92, 110, 120, 104, 86, 70, 58];
+
+  const hora = (h) => String(h).padStart(2, '0') + ':00';
+
+  function pintarLuz() {
+    const max = Math.max(...preciosLuz);
+    const baratas = [...preciosLuz.keys()].sort((a, b) => preciosLuz[a] - preciosLuz[b]).slice(0, 3);
+    const contenedor = document.getElementById('barras');
+    contenedor.innerHTML = '';
+    preciosLuz.forEach((p, h) => {
+      const barra = document.createElement('div');
+      barra.style.height = (p / max * 100) + '%';
+      barra.title = hora(h) + ': ' + p + ' €/MWh';
+      if (baratas.includes(h)) barra.className = 'barata';
+      contenedor.appendChild(barra);
+    });
+    const orden = baratas.slice().sort((a, b) => a - b).map(hora).join(', ');
+    document.getElementById('nota-luz').textContent = 'Horas más baratas (datos simulados): ' + orden + '.';
+  }
+
+  function calcularSaldo() {
+    const v = (id) => Number(document.getElementById(id).value) || 0;
+    const saldo = v('ingresos') - v('alquiler') - v('comida') - v('luz') - v('transporte') - v('otros');
+    const el = document.getElementById('saldo');
+    el.textContent = (saldo >= 0 ? 'Te sobran ' : 'Te faltan ') + Math.abs(saldo) + ' € al mes';
+    el.className = saldo >= 0 ? '' : 'mal';
+  }
+
+  function respuestaSimulada(texto) {
+    const t = texto.toLowerCase();
+    if (/luz|lavadora|hora|barat/.test(t)) return 'Las horas más baratas hoy son las 03:00, 04:00 y 05:00 (dato simulado).';
+    if (/ipc|aliment|subido|inflaci/.test(t)) return 'El IPC de alimentación ha subido un 3,1 % en el último año (dato simulado).';
+    if (/llega|presupuesto|900|gasto/.test(t)) return 'Prueba el simulador de presupuesto de la derecha con tus ingresos y gastos.';
+    return 'De momento solo sé hablar de precios, luz y presupuesto, y con datos simulados.';
+  }
+
+  function añadir(texto, quien) {
+    const log = document.getElementById('log');
+    const m = document.createElement('div');
+    m.className = 'msg ' + quien;
+    m.textContent = texto;
+    log.appendChild(m);
+    log.scrollTop = log.scrollHeight;
+  }
+
+  document.getElementById('form-chat').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const campo = document.getElementById('pregunta');
+    const texto = campo.value.trim();
+    if (!texto) return;
+    añadir(texto, 'yo');
+    añadir(respuestaSimulada(texto), 'bot');
+    campo.value = '';
+  });
+
+  document.querySelectorAll('.campo input').forEach((i) => i.addEventListener('input', calcularSaldo));
+
+  añadir('Hola, soy el asistente de BolsilloUni. Pregúntame por el IPC, la luz o tu presupuesto.', 'bot');
+  pintarLuz();
+  calcularSaldo();
+</script>
+</body>
+</html>
