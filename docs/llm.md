@@ -114,10 +114,53 @@ Desde la raíz del proyecto y con el entorno virtual activado:
 - Pruebas de tool calling superadas.
 - Cuatro pruebas obligatorias superadas.
 - Prueba conversacional de presupuesto superada.
-- Validación con la API real: pendiente.
+- Validación de la comunicación HTTP con FastAPI: correcta.
+- Validación con datos reales de PostgreSQL: pendiente.
 
 ### Git
 
 - Autor: Pablo Prost.
 - Rama: `feat/llm-api-real`.
 - Revisor asignado para la futura PR: Pablo Díaz.
+
+## Validación de la integración HTTP con FastAPI
+
+### Integración
+
+Se ha actualizado la rama `feat/llm-api-real` con los cambios de `feat/develop` para disponer de la implementación de FastAPI.
+
+Las cuatro herramientas del LLM realizan peticiones HTTP utilizando `requests` y la variable de entorno `API_BASE_URL`.
+
+### Configuración del entorno
+
+- `API_BASE_URL=http://localhost:8000`
+- `USE_MOCK_DATA=false`
+- `USE_MOCK_PRESUPUESTO=false`
+
+La variable `API_DATOS_SIMULADOS` permite identificar los datos de prueba recibidos desde FastAPI, aunque la comunicación HTTP sea real.
+
+### Arranque del servidor
+
+`python -m uvicorn api.main:app --reload --port 8000`
+
+### Resultados de las pruebas HTTP
+
+| Método | Endpoint | Resultado | Estado |
+|---|---|---|---|
+| GET | `/health` | Estado ok | Correcto |
+| GET | `/ipc` | Serie histórica de septiembre y octubre de 2026 | Correcto |
+| GET | `/luz/hoy` | Precio medio de 68,4 €/MWh del 09/12/2026 | Correcto |
+| GET | `/luz/mejor-hora?horas=2` | Franja de 03:00 a 05:00 | Correcto |
+| POST | `/presupuesto` | Saldo estimado de 65 € | Correcto |
+
+### Observaciones
+
+La comunicación HTTP con FastAPI funciona correctamente. Sin embargo, la implementación actual de los endpoints devuelve datos de prueba definidos en el código de la API.
+
+La validación de los datos procedentes de PostgreSQL queda pendiente de la integración correspondiente.
+
+### Estado final
+
+- Conexión HTTP con FastAPI: validada.
+- Cuatro herramientas implementadas y registradas en Gemini.
+- Pruebas obligatorias con datos
