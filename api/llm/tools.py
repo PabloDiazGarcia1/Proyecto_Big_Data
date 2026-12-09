@@ -152,8 +152,8 @@ def mejor_hora_luz(horas: int = 1) -> dict:
 
     print(f"[TOOL CALL] mejor_hora_luz({horas})")
 
-    if horas < 1 or horas > 24:
-        return {"error": "El número de horas debe estar entre 1 y 24"}
+    if horas < 1 or horas > 12:
+        return {"error": "El número de horas debe estar entre 1 y 12"}
 
     if USE_MOCK_DATA:
         if horas == 1:
