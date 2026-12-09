@@ -1,0 +1,135 @@
+# Plan de limpieza de datos del INE - BolsilloUni
+
+Autor: Javier Garrido López
+Fecha: 09/12/2026
+
+## 1. Objetivo
+
+El objetivo es analizar la estructura de los datos del IPC
+proporcionados por el Instituto Nacional de Estadística (INE)
+y diseñar un proceso de limpieza mediante Apache Spark.
+
+Estos datos permitirán conocer la evolución de los precios
+y del coste de vida de los estudiantes universitarios.
+
+## 2. Estructura de los datos del INE
+
+La API del INE puede devolver información en formato JSON.
+
+Los principales campos esperados son:
+
+- COD: identificador de la serie.
+- Nombre: descripción de la serie.
+- MetaData: información adicional de la serie.
+- Data: conjunto de observaciones.
+- Fecha: fecha del registro.
+- Anyo: año del registro.
+- FK_Periodo: identificador del periodo.
+- Valor: valor del indicador.
+
+Esta estructura deberá confirmarse con la respuesta real
+de la API obtenida por el responsable de ingesta.
+
+## 3. Estructura de los datos limpios
+
+| Campo | Tipo | Descripción |
+|---|---|---|
+| fecha | DATE | Fecha mensual del registro |
+| grupo | TEXT | Categoría de gasto |
+| provincia | TEXT | Provincia correspondiente |
+| valor | NUMERIC | Índice del IPC |
+
+## 4. Plan de limpieza con PySpark
+
+### 4.1. Valores nulos
+
+- Identificar los valores nulos.
+- Descartar registros sin campos obligatorios.
+- No sustituir valores desconocidos por cero.
+- Registrar el número de registros descartados.
+
+### 4.2. Formato de fechas
+
+- Convertir las fechas al formato AAAA-MM-DD.
+- Utilizar el primer día de cada mes.
+- Detectar fechas incorrectas.
+- Adaptar las fechas originales del JSON al formato final.
+
+### 4.3. Formato numérico
+
+- Convertir los valores del IPC a tipo numérico.
+- Sustituir las comas decimales por puntos.
+- Detectar valores no numéricos o incorrectos.
+
+### 4.4. Unidades de medida
+
+- Diferenciar los índices del IPC de las tasas porcentuales.
+- Comprobar la base de referencia de cada índice.
+- No mezclar series con diferentes bases.
+- No interpretar los índices como cantidades en euros.
+
+### 4.5. Duplicados
+
+- Detectar y eliminar registros exactamente iguales.
+- Utilizar fecha, grupo y provincia como clave.
+- Separar registros con valores contradictorios.
+
+### 4.6. Normalización de textos
+
+- Eliminar espacios innecesarios.
+- Unificar los nombres de las provincias.
+- Normalizar las categorías de gasto.
+
+## 5. Transformaciones posteriores
+
+Una vez realizada la limpieza, se calcularán:
+
+- Variación mensual del IPC.
+- Variación interanual del IPC.
+- Media móvil de 3 meses.
+- Media móvil de 12 meses.
+
+Variación mensual:
+
+(IPC actual / IPC del mes anterior - 1) * 100
+
+Variación interanual:
+
+(IPC actual / IPC del mismo mes del año anterior - 1) * 100
+
+Si no existen datos del periodo necesario, el resultado
+será nulo.
+
+## 6. Integración con PostgreSQL
+
+Spark leerá los datos originales de la tabla raw_ipc.
+
+Los datos limpios se almacenarán en la tabla ipc.
+
+Las variaciones y medias móviles se almacenarán en
+la tabla ipc_variacion.
+
+## 7. Control de calidad
+
+Se comprobará:
+
+- Ausencia de valores nulos en campos obligatorios.
+- Ausencia de registros duplicados.
+- Formatos de fecha correctos.
+- Valores numéricos válidos.
+- Coherencia de las unidades de medida.
+- Compatibilidad con el esquema de PostgreSQL.
+
+## 8. Próximos pasos
+
+- Confirmar la estructura real del JSON del INE.
+- Validar el proceso de limpieza con datos reales.
+- Implementar las variaciones y medias móviles.
+- Integrar Spark con PostgreSQL y Docker.
+
+## 9. Conclusión
+
+El proceso de limpieza permitirá transformar los datos
+originales del INE en información estructurada y fiable,
+facilitando su utilización desde la API y las
+visualizaciones de BolsilloUni.
