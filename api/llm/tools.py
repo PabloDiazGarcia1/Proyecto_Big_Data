@@ -19,6 +19,9 @@ USE_MOCK_PRESUPUESTO = (
     os.getenv("USE_MOCK_PRESUPUESTO", "false").lower() == "true"
 )
 
+API_DATOS_SIMULADOS = (
+    os.getenv("API_DATOS_SIMULADOS", "true").lower() == "true"
+)
 
 def llamar_api(endpoint, params=None, datos=None):
     """Realiza peticiones HTTP a la API de BolsilloUni."""
@@ -35,8 +38,11 @@ def llamar_api(endpoint, params=None, datos=None):
 
         resultado = r.json()
 
-        if not resultado:
+        if not resultado or not isinstance(resultado, dict):
             return {"error": "No hay datos disponibles"}
+
+        if API_DATOS_SIMULADOS and "error" not in resultado:
+            resultado["simulado"] = True
 
         return resultado
 
