@@ -133,3 +133,33 @@ El proceso de limpieza permitirá transformar los datos
 originales del INE en información estructurada y fiable,
 facilitando su utilización desde la API y las
 visualizaciones de BolsilloUni.
+
+## Resultados de la implementación (10/12/2026)
+
+Se ha implementado y comprobado el proceso de lectura, transformación, limpieza y almacenamiento de datos mediante PySpark y PostgreSQL.
+
+### Archivos desarrollados
+
+- `lectura_bd.py`: conexión y lectura de las tablas de PostgreSQL mediante JDBC.
+- `transformacion_datos.py`: transformación de los datos originales del INE y REE.
+- `limpieza_ipc.py`: normalización, validación y eliminación de duplicados.
+- `guardado_bd.py`: almacenamiento de los datos procesados en PostgreSQL.
+- `variaciones_ipc.py`: cálculo de variaciones mensuales, interanuales y medias móviles de tres meses.
+
+### Resultados obtenidos
+
+| Indicador | Registros |
+|---|---:|
+| IPC antes de la limpieza | 8162 |
+| IPC después de la limpieza | 8162 |
+| Precios de electricidad | 24 |
+| Registros de IPC procesados | 8162 |
+| Variaciones mensuales disponibles | 7420 |
+| Medias móviles disponibles | 6678 |
+| Variaciones interanuales disponibles | 0 |
+
+Las variaciones interanuales no están disponibles debido a que todavía no existe suficiente histórico de datos para comparar cada mes con el mismo mes del año anterior.
+
+Se ha verificado mediante consultas SQL que los datos se han almacenado correctamente en PostgreSQL.
+
+**Autor:** Javier Garrido López.
