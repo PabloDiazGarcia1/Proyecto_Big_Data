@@ -1,4 +1,6 @@
+
 import os
+
 from dotenv import load_dotenv
 from google import genai
 
@@ -8,9 +10,11 @@ MODEL = os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite")
 
 
 def crear_cliente():
-    api_key = os.getenv("GEMINI_API_KEY")
+    api_key = os.getenv("LLM_API_KEY")
 
-    if not api_key:
-        raise ValueError("No se ha configurado GEMINI_API_KEY")
+    if not api_key or not api_key.strip():
+        raise ValueError(
+            "No se ha configurado LLM_API_KEY"
+        )
 
     return genai.Client(api_key=api_key)
