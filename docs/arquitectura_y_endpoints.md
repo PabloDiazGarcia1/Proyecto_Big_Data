@@ -114,3 +114,13 @@ Normas generales: nombres en español y minúsculas, fechas en formato ISO (`AAA
     "herramientas_usadas": ["simular_presupuesto"]
   }
   ```
+### Nota sobre el gasto base fijo de `POST /presupuesto` (715 €)
+
+El endpoint `/presupuesto` suma al parámetro `gastos` (gastos personales extra introducidos por el estudiante) un **gasto estructural base de 715 €/mes**, calculado como referencia para un estudiante universitario que vive en piso compartido en València (zona universitaria / Benimaclet):
+
+- **Alquiler de habitación en piso compartido (420 €/mes):** estimación media de oferta en barrios universitarios de València (Benimaclet, Algirós, Blasco Ibáñez) según portales inmobiliarios y datos municipales de vivienda.
+- **Alimentación básica en hogar (180 €/mes):** cesta mensual individual ajustada por la evolución del grupo *Alimentos y bebidas no alcohólicas* del IPC (INE).
+- **Suministros compartidos (75 €/mes):** parte proporcional por estudiante de electricidad (referencia tarifas REE), agua, gas e internet fibra en un piso de 3-4 habitaciones.
+- **Transporte urbano en València (40 €/mes):** abono mensual joven / títulos multiviaje de EMT València y Metrovalencia.
+
+*(Total base = 420 + 180 + 75 + 40 = 715 €).*
