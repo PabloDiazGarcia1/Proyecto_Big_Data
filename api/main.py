@@ -10,6 +10,11 @@ from fastapi.middleware.cors import CORSMiddleware
 from psycopg2.extras import RealDictCursor
 from pydantic import BaseModel
 
+if __package__:
+    from .llm.chat import responder
+else:
+    from llm.chat import responder
+
 load_dotenv()
 
 ZONA_MADRID = ZoneInfo("Europe/Madrid")
@@ -211,7 +216,11 @@ def simular_presupuesto(datos: PresupuestoRequest):
 
 @app.post("/chat")
 def chat(datos: ChatRequest):
-    return {
-        "respuesta": "Endpoint /chat operativo con datos de prueba.",
-        "herramientas_usadas": [],
-    }
+    try:
+        return responder(datos.mensaje)
+
+    except Exception:
+        raise HTTPException(
+            status_code=502,
+            detail="El asistente no está disponible ahora mismo."
+        )
