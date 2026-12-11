@@ -7,13 +7,13 @@
 <style>
   :root {
     --fondo: #f4f7f5; --superficie: #ffffff; --texto: #12302f; --suave: #5b6f6c;
-    --linea: #d3ddd9; --acento: #0e7c7b; --acento-texto: #ffffff; --destacado: #e3a72f;
+    --linea: #d3ddd9; --acento: #0e7c7b; --acento-texto: #ffffff; --destacado: #e3a72f; --error: #c0392b;
     color-scheme: light;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --fondo: #0e1a19; --superficie: #162625; --texto: #e6f0ed; --suave: #9bb0ab;
-      --linea: #2a3f3d; --acento: #3cb7b5; --acento-texto: #0e1a19; --destacado: #f0b84a;
+      --linea: #2a3f3d; --acento: #3cb7b5; --acento-texto: #0e1a19; --destacado: #f0b84a; --error: #ff7b6b;
       color-scheme: dark;
     }
   }
@@ -24,18 +24,18 @@
   header { padding-top: 28px; }
   h1 { margin: 0; font-size: 2rem; letter-spacing: -0.02em; }
   header p { margin: 4px 0 0; color: var(--suave); }
-  .aviso { margin: 16px 0 0; padding: 8px 12px; border-left: 4px solid var(--destacado);
-    background: var(--superficie); font-size: .92rem; }
+  .aviso { margin: 16px 0 0; padding: 8px 12px; border-left: 4px solid var(--error);
+    background: var(--superficie); font-size: .92rem; color: var(--texto); }
   main { display: grid; grid-template-columns: 1.1fr 1fr; gap: 20px; padding-top: 20px; padding-bottom: 40px; }
   @media (max-width: 800px) { main { grid-template-columns: 1fr; } }
   section { background: var(--superficie); border: 1px solid var(--linea); border-radius: 10px; padding: 18px; }
   h2 { margin: 0 0 12px; font-size: 1.15rem; }
   .col { display: grid; gap: 20px; align-content: start; }
-  /* chat */
   #chat { display: flex; flex-direction: column; min-height: 460px; }
   #log { flex: 1; overflow-y: auto; max-height: 420px; display: flex; flex-direction: column; gap: 10px; padding-bottom: 8px; }
-  .msg { max-width: 85%; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--linea); }
+  .msg { max-width: 85%; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--linea); white-space: pre-wrap; }
   .msg.yo { align-self: flex-end; background: var(--acento); color: var(--acento-texto); border-color: var(--acento); }
+  .msg.error { border-color: var(--error); color: var(--error); }
   form.fila { display: flex; gap: 8px; margin-top: 8px; }
   input, button { font: inherit; }
   input { padding: 8px 10px; border: 1px solid var(--linea); border-radius: 8px;
@@ -43,24 +43,25 @@
   form.fila input { flex: 1; }
   button { padding: 8px 14px; border: 0; border-radius: 8px; background: var(--acento);
     color: var(--acento-texto); font-weight: 600; cursor: pointer; }
+  button:disabled { opacity: .6; cursor: wait; }
   :focus-visible { outline: 3px solid var(--destacado); outline-offset: 2px; }
-  /* gráfico */
   #barras { display: flex; align-items: flex-end; gap: 3px; height: 140px; border-bottom: 1px solid var(--linea); }
   #barras div { flex: 1; background: var(--acento); border-radius: 3px 3px 0 0; opacity: .75; }
   #barras div.barata { background: var(--destacado); opacity: 1; }
   .ejes { display: flex; justify-content: space-between; color: var(--suave); font-size: .8rem; margin-top: 4px; }
   .nota { color: var(--suave); font-size: .9rem; margin: 8px 0 0; }
-  /* simulador */
-  .campo { display: grid; grid-template-columns: 1fr 110px; gap: 8px; align-items: center; margin-bottom: 8px; }
-  #saldo { margin: 12px 0 0; font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; }
-  #saldo.mal { color: #c0392b; }
+  .nota.error { color: var(--error); }
+  .campo { display: grid; grid-template-columns: 1fr 130px; gap: 8px; align-items: center; margin-bottom: 8px; }
+  #resultado { margin: 12px 0 0; }
+  #saldo { font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; margin: 0; }
+  #saldo.mal { color: var(--error); }
 </style>
 </head>
 <body>
 <header>
   <h1>BolsilloUni</h1>
   <p>¿Te llega el dinero para estudiar en València?</p>
-  <p class="aviso">Versión de prueba con datos simulados. Todavía no está conectada a la API.</p>
+  <p class="aviso" id="estado" hidden></p>
 </header>
 
 <main>
@@ -69,7 +70,7 @@
     <div id="log" role="log" aria-live="polite"></div>
     <form class="fila" id="form-chat">
       <input id="pregunta" type="text" aria-label="Tu pregunta" placeholder="¿A qué hora es más barata la luz?" autocomplete="off">
-      <button type="submit">Enviar</button>
+      <button type="submit" id="enviar">Enviar</button>
     </form>
   </section>
 
@@ -77,85 +78,151 @@
     <section aria-labelledby="t-luz">
       <h2 id="t-luz">Precio de la luz hoy</h2>
       <div id="barras" role="img" aria-label="Precio de la electricidad por hora, con las horas más baratas destacadas"></div>
-      <div class="ejes"><span>00:00</span><span>12:00</span><span>23:00</span></div>
-      <p class="nota" id="nota-luz"></p>
+      <div class="ejes"><span id="eje-ini">—</span><span id="eje-fin">—</span></div>
+      <p class="nota" id="nota-luz">Cargando precios…</p>
     </section>
 
     <section aria-labelledby="t-sim">
       <h2 id="t-sim">Simulador de presupuesto mensual</h2>
       <div class="campo"><label for="ingresos">Ingresos (€)</label><input id="ingresos" type="number" min="0" value="900"></div>
-      <div class="campo"><label for="alquiler">Alquiler (€)</label><input id="alquiler" type="number" min="0" value="400"></div>
-      <div class="campo"><label for="comida">Comida (€)</label><input id="comida" type="number" min="0" value="200"></div>
-      <div class="campo"><label for="luz">Luz e internet (€)</label><input id="luz" type="number" min="0" value="60"></div>
-      <div class="campo"><label for="transporte">Transporte (€)</label><input id="transporte" type="number" min="0" value="30"></div>
-      <div class="campo"><label for="otros">Otros gastos (€)</label><input id="otros" type="number" min="0" value="150"></div>
-      <p id="saldo" aria-live="polite"></p>
+      <div class="campo"><label for="gastos">Otros gastos (€)</label><input id="gastos" type="number" min="0" value="0"></div>
+      <div class="campo"><label for="barrio">Barrio</label><input id="barrio" type="text" value="Benimaclet"></div>
+      <button type="button" id="calcular">Calcular</button>
+      <div id="resultado" aria-live="polite"></div>
     </section>
   </div>
 </main>
 
 <script>
-  // Datos simulados. Cuando exista la API se sustituyen por llamadas a /luz/hoy, /presupuesto y /chat.
-  const preciosLuz = [52, 48, 44, 41, 40, 43, 55, 78, 96, 88, 72, 66, 60, 58, 56, 62, 74, 92, 110, 120, 104, 86, 70, 58];
+  // La API corre en el puerto 8000 (docker compose up). El front se sirve en el 3000.
+  const API = 'http://localhost:8000';
 
-  const hora = (h) => String(h).padStart(2, '0') + ':00';
+  async function pedir(ruta, opciones) {
+    const r = await fetch(API + ruta, opciones);
+    if (!r.ok) throw new Error('La API respondió ' + r.status);
+    return r.json();
+  }
 
-  function pintarLuz() {
-    const max = Math.max(...preciosLuz);
-    const baratas = [...preciosLuz.keys()].sort((a, b) => preciosLuz[a] - preciosLuz[b]).slice(0, 3);
-    const contenedor = document.getElementById('barras');
-    contenedor.innerHTML = '';
-    preciosLuz.forEach((p, h) => {
+  function enviarJSON(datos) {
+    return { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(datos) };
+  }
+
+  function mostrarEstado(texto) {
+    const el = document.getElementById('estado');
+    el.textContent = texto;
+    el.hidden = !texto;
+  }
+
+  // ---------- Precio de la luz ----------
+  const hora = (iso) => iso.slice(11, 16);
+
+  function pintarLuz(horas) {
+    const barras = document.getElementById('barras');
+    const nota = document.getElementById('nota-luz');
+    barras.innerHTML = '';
+    nota.className = 'nota';
+    if (!horas.length) {
+      nota.textContent = 'Todavía no hay precios para hoy.';
+      return;
+    }
+    const precios = horas.map((h) => h.precio_mwh);
+    const max = Math.max(...precios);
+    const baratas = [...precios.keys()].sort((a, b) => precios[a] - precios[b]).slice(0, 3);
+    horas.forEach((h, i) => {
       const barra = document.createElement('div');
-      barra.style.height = (p / max * 100) + '%';
-      barra.title = hora(h) + ': ' + p + ' €/MWh';
-      if (baratas.includes(h)) barra.className = 'barata';
-      contenedor.appendChild(barra);
+      barra.style.height = (h.precio_mwh / max * 100) + '%';
+      barra.title = hora(h.fecha_hora) + ': ' + h.precio_mwh + ' €/MWh';
+      if (baratas.includes(i)) barra.className = 'barata';
+      barras.appendChild(barra);
     });
-    const orden = baratas.slice().sort((a, b) => a - b).map(hora).join(', ');
-    document.getElementById('nota-luz').textContent = 'Horas más baratas (datos simulados): ' + orden + '.';
+    document.getElementById('eje-ini').textContent = hora(horas[0].fecha_hora);
+    document.getElementById('eje-fin').textContent = hora(horas[horas.length - 1].fecha_hora);
+    const orden = baratas.slice().sort((a, b) => a - b).map((i) => hora(horas[i].fecha_hora)).join(', ');
+    nota.textContent = 'Horas más baratas: ' + orden + '.';
   }
 
-  function calcularSaldo() {
-    const v = (id) => Number(document.getElementById(id).value) || 0;
-    const saldo = v('ingresos') - v('alquiler') - v('comida') - v('luz') - v('transporte') - v('otros');
-    const el = document.getElementById('saldo');
-    el.textContent = (saldo >= 0 ? 'Te sobran ' : 'Te faltan ') + Math.abs(saldo) + ' € al mes';
-    el.className = saldo >= 0 ? '' : 'mal';
+  async function cargarLuz() {
+    try {
+      const datos = await pedir('/luz/hoy');
+      pintarLuz(datos.horas || []);
+      mostrarEstado('');
+    } catch (e) {
+      const nota = document.getElementById('nota-luz');
+      nota.textContent = 'No se pudieron cargar los precios.';
+      nota.className = 'nota error';
+      mostrarEstado('No se pudo conectar con la API. Comprueba que está en marcha (docker compose up).');
+    }
   }
 
-  function respuestaSimulada(texto) {
-    const t = texto.toLowerCase();
-    if (/luz|lavadora|hora|barat/.test(t)) return 'Las horas más baratas hoy son las 03:00, 04:00 y 05:00 (dato simulado).';
-    if (/ipc|aliment|subido|inflaci/.test(t)) return 'El IPC de alimentación ha subido un 3,1 % en el último año (dato simulado).';
-    if (/llega|presupuesto|900|gasto/.test(t)) return 'Prueba el simulador de presupuesto de la derecha con tus ingresos y gastos.';
-    return 'De momento solo sé hablar de precios, luz y presupuesto, y con datos simulados.';
-  }
-
-  function añadir(texto, quien) {
+  // ---------- Chat ----------
+  function añadir(texto, clase) {
     const log = document.getElementById('log');
     const m = document.createElement('div');
-    m.className = 'msg ' + quien;
+    m.className = 'msg ' + clase;
     m.textContent = texto;
     log.appendChild(m);
     log.scrollTop = log.scrollHeight;
+    return m;
   }
 
-  document.getElementById('form-chat').addEventListener('submit', (e) => {
+  document.getElementById('form-chat').addEventListener('submit', async (e) => {
     e.preventDefault();
     const campo = document.getElementById('pregunta');
-    const texto = campo.value.trim();
-    if (!texto) return;
-    añadir(texto, 'yo');
-    añadir(respuestaSimulada(texto), 'bot');
+    const boton = document.getElementById('enviar');
+    const mensaje = campo.value.trim();
+    if (!mensaje) return;
+    añadir(mensaje, 'yo');
     campo.value = '';
+    boton.disabled = true;
+    const burbuja = añadir('Pensando…', 'bot');
+    try {
+      const datos = await pedir('/chat', enviarJSON({ mensaje }));
+      burbuja.textContent = datos.respuesta;
+    } catch (err) {
+      burbuja.textContent = 'No he podido responder ahora mismo. Inténtalo de nuevo en un momento.';
+      burbuja.classList.add('error');
+    } finally {
+      boton.disabled = false;
+      campo.focus();
+    }
   });
 
-  document.querySelectorAll('.campo input').forEach((i) => i.addEventListener('input', calcularSaldo));
+  // ---------- Simulador de presupuesto ----------
+  document.getElementById('calcular').addEventListener('click', async () => {
+    const resultado = document.getElementById('resultado');
+    const datos = {
+      ingresos: Number(document.getElementById('ingresos').value) || 0,
+      gastos: Number(document.getElementById('gastos').value) || 0,
+      barrio: document.getElementById('barrio').value.trim() || 'Benimaclet',
+    };
+    resultado.className = '';
+    resultado.textContent = 'Calculando…';
+    try {
+      const r = await pedir('/presupuesto', enviarJSON(datos));
+      resultado.innerHTML = '';
+      const saldo = document.createElement('p');
+      saldo.id = 'saldo';
+      saldo.className = r.saldo_estimado >= 0 ? '' : 'mal';
+      saldo.textContent = (r.saldo_estimado >= 0 ? 'Te sobran ' : 'Te faltan ') + Math.abs(r.saldo_estimado) + ' € al mes';
+      resultado.appendChild(saldo);
+      const detalle = document.createElement('p');
+      detalle.className = 'nota';
+      detalle.textContent = 'Gasto estimado en ' + r.barrio + ': ' + r.gasto_total_estimado + ' € (datos de ' + r.fecha_datos + ').';
+      resultado.appendChild(detalle);
+      (r.avisos || []).forEach((a) => {
+        const p = document.createElement('p');
+        p.className = 'nota error';
+        p.textContent = a;
+        resultado.appendChild(p);
+      });
+    } catch (err) {
+      resultado.textContent = 'No se pudo calcular el presupuesto. ¿Está la API en marcha?';
+      resultado.className = 'nota error';
+    }
+  });
 
   añadir('Hola, soy el asistente de BolsilloUni. Pregúntame por el IPC, la luz o tu presupuesto.', 'bot');
-  pintarLuz();
-  calcularSaldo();
+  cargarLuz();
 </script>
 </body>
 </html>
