@@ -163,3 +163,59 @@ Las variaciones interanuales no están disponibles debido a que todavía no exis
 Se ha verificado mediante consultas SQL que los datos se han almacenado correctamente en PostgreSQL.
 
 **Autor:** Javier Garrido López.
+
+
+## Integración de Spark en Docker (11/12/2026)
+
+Se ha integrado el procesamiento de datos con PySpark dentro de Docker,
+permitiendo ejecutar el proceso sin depender de una instalación local
+de Java, Spark o Hadoop en el ordenador del usuario.
+
+### Cambios realizados
+
+- Creación del Dockerfile de Spark.
+- Incorporación del servicio Spark en docker-compose.yml.
+- Adaptación de la conexión a PostgreSQL mediante variables de entorno.
+- Configuración automática del conector JDBC de PostgreSQL.
+- Ejecución del proceso de transformación, limpieza y cálculo de variaciones.
+- Comunicación entre Spark y PostgreSQL mediante la red de Docker.
+
+### Comandos de ejecución
+
+Construcción de la imagen de Spark:
+
+```bash
+docker compose build spark
+```
+
+Prueba de conexión y lectura de PostgreSQL:
+
+```bash
+docker compose run --rm spark python spark/lectura_bd.py
+```
+
+Ejecución del procesamiento completo:
+
+```bash
+docker compose run --rm spark
+```
+
+### Resultados de la verificación
+
+| Tabla | Registros |
+|---|---:|
+| ipc | 8162 |
+| precio_luz | 24 |
+| ipc_variacion | 8162 |
+| Total | 16348 |
+
+Se ha comprobado mediante consultas SQL que el procesamiento desde
+Docker mantiene el número de registros esperado.
+
+Las variaciones interanuales siguen pendientes de disponer de
+suficiente histórico de datos.
+
+La integración permite ejecutar el procesamiento de BolsilloUni
+en un entorno Docker, facilitando su portabilidad y reproducibilidad.
+
+Autor: Javier Garrido López.

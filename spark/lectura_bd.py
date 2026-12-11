@@ -6,19 +6,20 @@ from pyspark.sql import SparkSession
 # Cargar las variables de configuración del archivo .env
 ruta_env = Path(__file__).resolve().parents[1] / ".env"
 
-with open(ruta_env, encoding="utf-8-sig") as archivo:
-    for linea in archivo:
-        linea = linea.strip()
-        if linea and not linea.startswith("#") and "=" in linea:
-            clave, valor = linea.split("=", 1)
-            os.environ.setdefault(
-                clave.strip(), valor.strip().strip("\"'")
-            )
+if ruta_env.exists():
+    with open(ruta_env, encoding="utf-8-sig") as archivo:
+        for linea in archivo:
+            linea = linea.strip()
+            if linea and not linea.startswith("#") and "=" in linea:
+                clave, valor = linea.split("=", 1)
+                os.environ.setdefault(
+                    clave.strip(), valor.strip().strip("\"'")
+                )
 
 
 # Configuración de PostgreSQL
-DB_HOST = "localhost"
-DB_PORT = "5432"
+DB_HOST = os.getenv("POSTGRES_HOST", "localhost")
+DB_PORT = os.getenv("POSTGRES_PORT", "5432")
 DB_NAME = os.environ["POSTGRES_DB"]
 DB_USER = os.environ["POSTGRES_USER"]
 DB_PASSWORD = os.environ["POSTGRES_PASSWORD"]
@@ -33,10 +34,9 @@ def crear_spark():
         .appName("BolsilloUni-LecturaBD")
         .master("local[2]")
         .config(
-    "spark.driver.extraClassPath",
-    str(Path.home() / ".ivy2.5.2" / "jars" /
-        "org.postgresql_postgresql-42.7.4.jar")
-)
+            "spark.jars.packages",
+            "org.postgresql:postgresql:42.7.4"
+        )
         .getOrCreate()
     )
 
