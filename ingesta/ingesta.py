@@ -1,7 +1,8 @@
 import os
 import sys
 import time
-from datetime import date
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
 
 import requests
 import psycopg2
@@ -32,7 +33,7 @@ def guardar_raw(tabla, datos):
 
 
 def ingesta_ree():
-    hoy = date.today().isoformat()
+    hoy = datetime.now(ZoneInfo("Europe/Madrid")).date().isoformat()
     url = "https://apidatos.ree.es/es/datos/mercados/precios-mercados-tiempo-real"
     parametros = {
         "start_date": hoy + "T00:00",
@@ -43,11 +44,11 @@ def ingesta_ree():
     respuesta = requests.get(url, params=parametros, timeout=30)
     respuesta.raise_for_status()
     guardar_raw("raw_precio_luz", respuesta.json())
-    print("REE: datos guardados")
+    print("REE: datos guardados", flush=True)
 
 
 def ingesta_ine():
-    hoy = date.today()
+    hoy = datetime.now(ZoneInfo("Europe/Madrid")).date()
     inicio = date(hoy.year - 1, hoy.month, 1)
     url = "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76141"
     parametros = {"date": f"{inicio:%Y%m%d}:{hoy:%Y%m%d}"}
@@ -55,29 +56,28 @@ def ingesta_ine():
     respuesta = requests.get(url, params=parametros, timeout=30)
     respuesta.raise_for_status()
     guardar_raw("raw_ipc", respuesta.json())
-    print("INE: datos guardados")
+    print("INE: datos guardados", flush=True)
 
 
 if __name__ == "__main__":
-    ingesta_ree()
-    ingesta_ine()
-
-    # En modo programado, REE cada hora e INE al cambiar de mes.
     if "--programado" in sys.argv:
-        ultimo_mes = date.today().strftime("%Y-%m")
+        ultimo_mes = None
 
         while True:
-            time.sleep(3600)
-
             try:
                 ingesta_ree()
-            except (requests.RequestException, psycopg2.Error) as error:
-                print("Error REE:", error)
+            except (requests.RequestException, psycopg2.Error, ValueError) as error:
+                print("Error REE:", error, flush=True)
 
-            mes_actual = date.today().strftime("%Y-%m")
+            mes_actual = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%Y-%m")
             if mes_actual != ultimo_mes:
                 try:
                     ingesta_ine()
                     ultimo_mes = mes_actual
-                except (requests.RequestException, psycopg2.Error) as error:
-                    print("Error INE:", error)
+                except (requests.RequestException, psycopg2.Error, ValueError) as error:
+                    print("Error INE:", error, flush=True)
+
+            time.sleep(3600)
+    else:
+        ingesta_ree()
+        ingesta_ine()
