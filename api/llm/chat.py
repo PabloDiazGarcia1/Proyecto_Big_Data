@@ -63,6 +63,12 @@ gastos adicionales y barrio.
 
 Si falta alguno de esos datos, pregunta al usuario.
 Nunca inventes los gastos ni el barrio.
+
+Los resultados de presupuesto son estimaciones,
+no gastos reales garantizados del usuario.
+
+No presentes el presupuesto como un dato exacto
+ni garantices que los ingresos serán suficientes.
 """
 
 
