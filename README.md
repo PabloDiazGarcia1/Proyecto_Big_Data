@@ -20,6 +20,8 @@ Equipo 2 · Proyecto Big Data I · Grado en Ciencia de Datos · Universidad Euro
 
    En PowerShell: `Copy-Item .env.example .env`
 
+   Rellena `LLM_API_KEY` con tu clave de Gemini para que funcione el chat.
+
 3. Levanta los servicios:
 
    ```bash
@@ -50,8 +52,8 @@ Para repetir el arranque desde cero (borra los datos): `docker compose down -v`
 
 ## Cómo trabajamos
 
-- La rama base es `feat/develop`. `main` queda para las versiones estables y la entrega final.
-- Cada tarea va en su rama, sale de `feat/develop` y entra con una pull request revisada por otro compañero.
+- La rama base es `develop`. `main` queda para las versiones estables y la entrega final.
+- Cada tarea va en su rama, sale de `develop` y entra con una pull request revisada por otro compañero.
 - Las claves nunca se suben: van en `.env`, que Git ignora.
 
 ## Estado
