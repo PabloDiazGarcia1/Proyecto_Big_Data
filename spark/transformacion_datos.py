@@ -1,3 +1,4 @@
+import sys
 from pyspark.sql import functions as F
 from lectura_bd import crear_spark, leer_tabla
 from limpieza_ipc import limpiar_ipc
@@ -110,6 +111,11 @@ if __name__ == "__main__":
         raw_ipc = leer_tabla(spark, "raw_ipc")
         raw_luz = leer_tabla(spark, "raw_precio_luz")
 
+        # Comprobar que la ingesta ha guardado datos
+        if raw_ipc.count() == 0 or raw_luz.count() == 0:
+            print("Las tablas crudas están vacías: se reintentará más tarde.")
+            sys.exit(1)
+
         ipc = transformar_ipc(raw_ipc)
         luz = transformar_luz(raw_luz)
 
@@ -118,6 +124,11 @@ if __name__ == "__main__":
         ipc = limpiar_ipc(ipc)
 
         print("Registros IPC después de la limpieza:", ipc.count())
+
+        # Una respuesta JSON sin observaciones tampoco es una ingesta válida.
+        if ipc.isEmpty() or luz.isEmpty():
+            print("No hay observaciones válidas del IPC o de REE: se reintentará más tarde.")
+            sys.exit(1)
 
         print("\nDATOS TRANSFORMADOS DEL IPC")
         ipc.printSchema()
