@@ -124,3 +124,15 @@ El endpoint `/presupuesto` suma al parámetro `gastos` (gastos personales extra 
 - **Transporte urbano en València (40 €/mes):** abono mensual joven / títulos multiviaje de EMT València y Metrovalencia.
 
 *(Total base = 420 + 180 + 75 + 40 = 715 €).*
+
+#### `GET /ipc/grupos`
+Devuelve las combinaciones `(grupo, provincia)` disponibles en la base de datos. Por defecto `GET /ipc` usa `grupo="Índice general"` y `provincia="Valencia"`.
+
+```json
+{
+  "series": [
+    { "grupo": "Alimentos y bebidas no alcohólicas", "provincia": "Valencia" },
+    { "grupo": "Índice general", "provincia": "Valencia" }
+  ]
+}
+```
