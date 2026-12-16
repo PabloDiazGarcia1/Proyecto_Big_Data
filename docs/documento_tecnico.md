@@ -199,7 +199,7 @@ bolsillouni/
 
 ## 12. Cómo trabajamos con Git
 
-- Nadie trabaja directamente en `main`: cada tarea sale de la rama feat/develop, va en su propia rama y entra por pull request hacia feat/develop (`feat/ingesta`, `feat/spark-limpieza`, `feat/api-ipc`, `feat/llm-tools`, `feat/front-chat`).
+- Nadie trabaja directamente en `main`: cada tarea sale de la rama develop, va en su propia rama y entra por pull request hacia develop (`feat/ingesta`, `feat/spark-limpieza`, `feat/api-ipc`, `feat/llm-tools`, `feat/front-chat`).
 - Todo entra por **pull request**. Cada persona abre **al menos 2 PR** y cada PR la revisa otro compañero de verdad (comentarios o comprobación).
 - Commits pequeños y frecuentes, con mensajes que digan qué cambia: `Añade endpoint /luz/hoy`, no `cambios`.
 - **Commits de todos, a lo largo de todo el proyecto**, no solo al final. El profesor revisa el historial.
