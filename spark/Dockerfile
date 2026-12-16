@@ -14,6 +14,11 @@ ENV PYSPARK_PYTHON=python
 WORKDIR /app
 
 # Instalar dependencias
+RUN pip install --no-cache-dir \
+    pyspark==4.0.1 \
+    psycopg2-binary==2.9.10
+
+# Reutilizar la capa de Spark al cambiar dependencias de visualizacion
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
