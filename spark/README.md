@@ -53,3 +53,23 @@ docker compose run --rm --no-deps -v "${PWD}/docs/img:/app/docs/img" spark pytho
 ```
 
 Se guarda en `docs/img/ipc_evolucion.png`. El script también admite `--grupo` y `--provincia` para seleccionar otra serie; para graficar se necesitan observaciones disponibles en la tabla de variaciones.
+
+## Histórico para el gráfico interanual
+
+Para conseguir comparaciones interanuales reales, en la base aislada se pidió a la **misma tabla del INE (76141)** el intervalo 01/01/2024–16/12/2026, sin cambiar el código de ingesta ni introducir datos sintéticos. Se guardó la respuesta original mediante la función `guardar_raw` de la ingesta.
+
+La carga de histórico se puede reproducir en un entorno de prueba con la ingesta levantada:
+
+```powershell
+docker compose exec -T ingesta python -c "import requests; from ingesta import guardar_raw; r=requests.get('https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76141',params={'date':'20240101:20261216'},timeout=90); r.raise_for_status(); d=r.json(); assert isinstance(d,list) and d; guardar_raw('raw_ipc',d)"
+docker compose run --rm --no-deps spark sh -c 'python spark/transformacion_datos.py && python spark/variaciones_ipc.py'
+docker compose run --rm --no-deps -v "${PWD}/docs/img:/app/docs/img" spark python spark/graficos.py
+```
+
+Resultados de la prueba con el histórico ampliado: 25.970 filas en `ipc`, 24 en `precio_luz` y 25.970 en `ipc_variacion`. Se obtuvieron 25.228 variaciones mensuales, 17.066 interanuales y 24.486 medias móviles. Se comprobó que las claves duplicadas y las variaciones sin IPC eran cero.
+
+El gráfico utiliza las 23 variaciones interanuales disponibles de Valencia, desde enero de 2025 hasta noviembre de 2026. La imagen se incluye en el repositorio:
+
+![Evolución interanual del IPC de Valencia](../docs/img/ipc_evolucion.png)
+
+Se repitieron ambos scripts contra las mismas dos respuestas del INE y la misma respuesta de REE: los recuentos se mantuvieron en 25.970, 24 y 25.970, con cero claves duplicadas y cero variaciones sin IPC. El volumen de prueba se puede eliminar sin afectar la base de desarrollo.
