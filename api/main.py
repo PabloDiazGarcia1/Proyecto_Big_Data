@@ -148,6 +148,14 @@ def luz_mejor_hora(horas: int = 1):
         "ahorro_vs_media_pct": ahorro_pct,
     }
 
+@app.get("/ipc/grupos")
+def ipc_grupos():
+    filas = consultar(
+        "SELECT DISTINCT grupo, provincia FROM ipc ORDER BY provincia, grupo"
+    )
+    if not filas:
+        raise HTTPException(status_code=404, detail="Todavía no hay datos de IPC.")
+    return {"series": filas}
 
 @app.get("/ipc")
 def get_ipc(
