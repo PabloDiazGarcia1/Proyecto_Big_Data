@@ -151,7 +151,7 @@ def luz_mejor_hora(horas: int = 1):
 
 @app.get("/ipc")
 def get_ipc(
-    grupo: str = "Alimentos",
+    grupo: str = "Índice general",
     provincia: str = "Valencia",
     desde: Optional[str] = None,
     hasta: Optional[str] = None,
