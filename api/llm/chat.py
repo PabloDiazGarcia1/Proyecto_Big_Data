@@ -9,7 +9,8 @@ from .tools import (
     consultar_ipc,
     consultar_luz_hoy,
     mejor_hora_luz,
-    simular_presupuesto
+    simular_presupuesto,
+    consultar_grupos_ipc
 )
 
 
@@ -50,6 +51,33 @@ solo puedes ayudar con precios y gastos de estudiantes.
 Para consultar el IPC necesitas grupo, provincia
 y un intervalo de fechas.
 
+Utiliza los nombres exactos de las series del INE.
+
+Utiliza consultar_grupos_ipc antes de consultar el IPC
+para descubrir los nombres exactos de grupos y provincias.
+
+Utiliza únicamente los nombres devueltos por esta herramienta.
+
+Si un grupo no existe para la provincia solicitada,
+informa al usuario de que no hay datos disponibles.
+
+No asumas que todos los grupos están disponibles
+en todas las provincias.
+
+Nunca inventes nombres de series.
+
+Para consultas sobre alimentación utiliza
+"Alimentos y bebidas no alcohólicas".
+
+Si el usuario solicita un grupo inexistente,
+informa de que no hay datos disponibles.
+No inventes nombres de grupos ni provincias.
+
+Distingue entre el valor del índice, la variación
+mensual y la variación interanual.
+No confundas la variación interanual con la
+variación acumulada durante el año.
+
 Para consultar la mejor hora de electricidad,
 utiliza una hora por defecto si no se especifica otra.
 
@@ -77,6 +105,7 @@ HERRAMIENTAS = {
     "consultar_luz_hoy": consultar_luz_hoy,
     "mejor_hora_luz": mejor_hora_luz,
     "simular_presupuesto": simular_presupuesto,
+    "consultar_grupos_ipc": consultar_grupos_ipc,
 }
 
 

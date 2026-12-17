@@ -164,3 +164,38 @@ La validación de los datos procedentes de PostgreSQL queda pendiente de la inte
 - Conexión HTTP con FastAPI: validada.
 - Cuatro herramientas implementadas y registradas en Gemini.
 - Pruebas obligatorias con datos
+
+
+## Pruebas con datos reales
+
+Fecha: 16/12/2026
+Responsable: Pablo Prost.
+
+Se ha desactivado el modo simulado y se han realizado
+pruebas directas de las herramientas contra FastAPI
+y PostgreSQL con datos procedentes del INE y REE.
+
+| Herramienta | Resultado | Estado |
+|---|---|---|
+| consultar_grupos_ipc | 14 grupos disponibles para Valencia | Correcto |
+| consultar_ipc | Índice general de noviembre: 105,21 | Correcto |
+| consultar_luz_hoy | Precio medio: 241,86 €/MWh | Correcto |
+| mejor_hora_luz | 05:00-06:00, 176,28 €/MWh | Correcto |
+
+La provincia debe consultarse como Valencia.
+
+La variación interanual del IPC aparece como null
+en los registros consultados. No debe inventarse.
+
+### Pruebas de integración /chat
+
+| Prueba | Resultado | Estado |
+|---|---|---|
+| Pregunta con datos reales | HTTP 502 | Pendiente |
+| Pregunta ambigua | HTTP 502 | Pendiente |
+| Pregunta fuera de tema | HTTP 502 | Pendiente |
+| Base de datos apagada | No realizada | Pendiente |
+
+Las herramientas funcionan de manera independiente.
+Las pruebas de integración quedan pendientes de
+validación del acceso al LLM.
