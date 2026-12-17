@@ -210,3 +210,39 @@ def simular_presupuesto(
             "barrio": barrio
         }
     )
+
+
+def consultar_grupos_ipc(provincia: str = "") -> dict:
+    """
+    Consulta los grupos y provincias disponibles del IPC.
+
+    Args:
+        provincia: Nombre completo o parcial de la provincia.
+            Si se deja vacío, devuelve los nombres disponibles.
+    """
+
+    print(f"[TOOL CALL] consultar_grupos_ipc({provincia})")
+
+    resultado = llamar_api("/ipc/grupos")
+
+    if "error" in resultado:
+        return resultado
+
+    series = resultado.get("series", [])
+
+    if provincia.strip():
+        series = [
+            serie for serie in series
+            if provincia.strip().casefold()
+            in serie["provincia"].casefold()
+        ]
+
+        if not series:
+            return {"error": "No hay series para esa provincia"}
+
+        return {"series": series}
+
+    return {
+        "grupos": sorted({serie["grupo"] for serie in series}),
+        "provincias": sorted({serie["provincia"] for serie in series})
+    }

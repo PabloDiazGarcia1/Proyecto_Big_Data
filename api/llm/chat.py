@@ -9,7 +9,8 @@ from .tools import (
     consultar_ipc,
     consultar_luz_hoy,
     mejor_hora_luz,
-    simular_presupuesto
+    simular_presupuesto,
+    consultar_grupos_ipc
 )
 
 
@@ -52,8 +53,18 @@ y un intervalo de fechas.
 
 Utiliza los nombres exactos de las series del INE.
 
-Para consultas sobre el IPC general utiliza
-"Índice general".
+Utiliza consultar_grupos_ipc antes de consultar el IPC
+para descubrir los nombres exactos de grupos y provincias.
+
+Utiliza únicamente los nombres devueltos por esta herramienta.
+
+Si un grupo no existe para la provincia solicitada,
+informa al usuario de que no hay datos disponibles.
+
+No asumas que todos los grupos están disponibles
+en todas las provincias.
+
+Nunca inventes nombres de series.
 
 Para consultas sobre alimentación utiliza
 "Alimentos y bebidas no alcohólicas".
@@ -94,6 +105,7 @@ HERRAMIENTAS = {
     "consultar_luz_hoy": consultar_luz_hoy,
     "mejor_hora_luz": mejor_hora_luz,
     "simular_presupuesto": simular_presupuesto,
+    "consultar_grupos_ipc": consultar_grupos_ipc,
 }
 
 
