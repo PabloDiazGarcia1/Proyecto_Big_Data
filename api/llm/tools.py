@@ -20,7 +20,7 @@ USE_MOCK_PRESUPUESTO = (
 )
 
 API_DATOS_SIMULADOS = (
-    os.getenv("API_DATOS_SIMULADOS", "true").lower() == "true"
+    os.getenv("API_DATOS_SIMULADOS", "false").lower() == "true"
 )
 
 def llamar_api(endpoint, params=None, datos=None):
@@ -59,55 +59,18 @@ def consultar_ipc(
     hasta: str
 ) -> dict:
     """
-    Consulta la serie histórica del IPC y sus variaciones.
+    Consulta la serie histórica del IPC y sus variaciones
+    utilizando datos reales del INE.
 
     Args:
-        grupo: Grupo de gasto, por ejemplo Alimentos.
-        provincia: Provincia que se quiere consultar.
+        grupo: Nombre exacto del grupo de gasto, por ejemplo
+            Índice general o Alimentos y bebidas no alcohólicas.
+        provincia: Nombre exacto de la provincia en la base de datos.
         desde: Fecha inicial en formato AAAA-MM-DD.
         hasta: Fecha final en formato AAAA-MM-DD.
     """
 
     print(f"[TOOL CALL] consultar_ipc({grupo}, {provincia}, {desde}, {hasta})")
-
-    if USE_MOCK_DATA:
-        if (
-            grupo.lower() != "alimentos"
-            or provincia.lower() != "valencia"
-        ):
-            return {"error": "No hay datos disponibles"}
-
-        serie = [
-            {
-                "fecha": "2026-09-01",
-                "valor": 118.4,
-                "var_mensual": 0.4,
-                "var_interanual": 3.1,
-                "media_movil_3m": 3.0
-            },
-            {
-                "fecha": "2026-10-01",
-                "valor": 119.0,
-                "var_mensual": 0.5,
-                "var_interanual": 3.3,
-                "media_movil_3m": 3.2
-            }
-        ]
-
-        serie = [
-            dato for dato in serie
-            if desde <= dato["fecha"] <= hasta
-        ]
-
-        if not serie:
-            return {"error": "No hay datos para esas fechas"}
-
-        return {
-            "simulado": True,
-            "grupo": grupo,
-            "provincia": provincia,
-            "serie": serie
-        }
 
     return llamar_api(
         "/ipc",
